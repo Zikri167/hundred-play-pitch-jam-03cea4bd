@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/Zikri167/hundred-play-pitch-jam-03cea4bd/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 [![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/Zikri167/hundred-play-pitch-jam-03cea4bd/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 
-Entry for The Hundred-Play Pitch Jam on make.fun: a deterministic Python program that writes a four-line pitch for Second Shift, a one-screen cooking game where you race a ghost replay of your best run through a 90-second lunch rush. The program uses only the Python standard library, runs offline, and writes the same pitch text to /output/entry.txt on every run.
+Entry for The Hundred-Play Pitch Jam on make.fun: a deterministic Python program that writes a four-line pitch for Slackwater, a one-screen tide-garden game where the sea floods your island every twenty seconds and plants your seeds in new beds. The program uses only the Python standard library, runs offline, and writes the same pitch text to /output/entry.txt on every run.
 
 ## Run it
 

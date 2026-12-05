@@ -1,9 +1,9 @@
 import os
 
-PITCH = """Name: Second Shift
-Hook: You race a ghost replay of your best run through a 90-second lunch rush, and it reaches for the same tomato at the exact second you do.
-Core loop: You dash across a one-screen kitchen for tomatoes, your ghost beats you to them, so you grab eggs instead, hear the pan sizzle as the next ticket pops, shove past the ghost at the stove, and plate the dish before the bell.
-Why replay: The Best-Run Ghost updates every time you win, so your rival is always one step ahead; the Daily Pantry rotates a rare ingredient that rewrites every recipe, and a 30-day win streak fills your Ghost Cookbook with faster ghosts to hunt."""
+PITCH = """Name: Slackwater
+Hook: Every twenty seconds the sea swallows your island garden whole, floating your seeds to new beds while you sprint the shrinking sandbars to harvest before the paths drown.
+Core loop: At low tide you sprint over wet mud planting rice and kelp, then wade after floating baskets as the flood returns, snatch ripe crops from shrinking sandbars, and replant the seeds the water dropped in unexpected places.
+Why replay: Beds stay where the tide planted them, so each flood designs the next garden; the moon rewrites tide height and timing daily over a 28-day cycle, drowned beds breed salt-tolerant strains, and a monthly king tide exposes heirloom seeds in a wreck bed."""
 
 
 def main():
